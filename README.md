@@ -3,7 +3,7 @@
 <div align="center">
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=itz-me-roy"><img src="https://www.gitskins.com/api/section/hero?username=itz-me-roy&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F307634508%3Fu%3D1249e5fcf726c05d22035de8708b91a6eff87deb%26v%3D4" alt="itz-me-roy hero visual" /></a>
+ <img src="https://www.gitskins.com/api/section/hero?username=itz-me-roy&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F307634508%3Fu%3D1249e5fcf726c05d22035de8708b91a6eff87deb%26v%3D4" alt="itz-me-roy hero visual" /></a>
 </p>
 
 <p><b>Python or Full stack developer</b></p>
