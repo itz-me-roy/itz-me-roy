@@ -6,7 +6,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=itz-me-roy"><img src="https://www.gitskins.com/api/section/hero?username=itz-me-roy&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F307634508%3Fu%3D1249e5fcf726c05d22035de8708b91a6eff87deb%26v%3D4" alt="itz-me-roy hero visual" /></a>
 </p>
 
-<p><b>Freelance developer or consultant</b></p>
+<p><b>Python or Full stack developer</b></p>
 
 </div>
 
@@ -40,7 +40,7 @@
 
 <a href="https://github.com/itz-me-roy">GitHub</a>
 
-<p align="center"><sub>Bharath · Creative portfolio generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=itz-me-roy">GitSkins</a></sub></p>
+<p align="center"><sub>Bharath · Creative portfolio</sub></p>
 
 <!-- gitskins:architecture -->
 ### How [lunarandmartianoutpost](https://github.com/itz-me-roy/lunar_and_martian_outpost) works
