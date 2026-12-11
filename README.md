@@ -51,6 +51,4 @@ Lunar and Martian Outpost Game is a Django browser trainer where a child shares 
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/repo-diagram/image?owner=itz-me-roy&amp;repo=lunar_and_martian_outpost&amp;theme=dark&amp;v=1796915008639">
   <img alt="Architecture diagram of itz-me-roy/lunarandmartianoutpost" src="https://www.gitskins.com/api/repo-diagram/image?owner=itz-me-roy&amp;repo=lunar_and_martian_outpost&amp;theme=light&amp;v=1796915008639">
 </picture></a>
-
-<sub>Drawn from the code by <a href="https://www.gitskins.com">GitSkins</a></sub>
 <!-- /gitskins:architecture -->
